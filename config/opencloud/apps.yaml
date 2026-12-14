@@ -1,0 +1,11 @@
+maps:
+  config:
+    folderViewEnabled: false
+unzip: {}
+planner: {}
+importer:
+  config:
+    companionUrl: https://cloud.opencloud.test.com/companion
+forms: {}
+chat: {}
+office-home: {}

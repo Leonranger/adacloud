@@ -1,0 +1,6 @@
+---
+services:
+  collabora:
+    ports:
+      # expose the collabora server on localhost
+      - "127.0.0.1:9980:9980"
