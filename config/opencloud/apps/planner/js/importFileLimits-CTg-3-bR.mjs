@@ -1,0 +1,1 @@
+var e=20971520;function t(t){return typeof t.size==`number`&&t.size>e}function n(t){return t.length>e}function r(e){return e(`This file is too large to import. The maximum size is %{megabytes} MB.`,{megabytes:20})}export{n,r,t};

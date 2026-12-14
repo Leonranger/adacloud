@@ -1,0 +1,7 @@
+{
+  "name": "office-home",
+  "version": "1.0.0",
+  "description": "Native OpenCloud home screens for Docs, Sheets, Slides and Draw.",
+  "license": "AGPL-3.0-only",
+  "entrypoint": "js/remoteEntry-Cwv53_dX.mjs"
+}

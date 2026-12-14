@@ -1,0 +1,10 @@
+{
+  "config": {
+    "companionUrl": ""
+  },
+  "name": "web-app-importer",
+  "version": "2.0.2",
+  "description": "OpenCloud Web importer",
+  "license": "AGPL-3.0",
+  "entrypoint": "js/remoteEntry-DKptrWCb.mjs"
+}

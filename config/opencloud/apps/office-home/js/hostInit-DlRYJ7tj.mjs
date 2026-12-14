@@ -1,0 +1,1 @@
+import{t as e}from"./preload-helper-DclECHGd.mjs";await(await e(()=>import(`./remoteEntry-Cwv53_dX.mjs`),[],import.meta.url)).init();

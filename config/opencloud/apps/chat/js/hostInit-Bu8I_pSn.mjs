@@ -1,0 +1,1 @@
+import{t as e}from"./preload-helper-uBIymjUX.mjs";await(await e(()=>import(`./remoteEntry-sS3Lt_Zz.mjs`),[],import.meta.url)).init();

@@ -1,0 +1,1 @@
+html.planner-app #web-nav-sidebar .oc-sidebar-nav li:first-child .oc-sidebar-nav-item-link>span>span:last-child{opacity:0}html.planner-app #web-nav-sidebar .oc-sidebar-nav-item-link.active{background-color:var(--oc-role-surface,#fbfcfe);color:var(--oc-role-on-surface,#191c1d);outline-color:var(--oc-role-surface-container-highest,#eceef0)}

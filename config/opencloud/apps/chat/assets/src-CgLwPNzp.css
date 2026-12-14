@@ -1,0 +1,2 @@
+/*! tailwindcss v4.3.3 | MIT License | https://tailwindcss.com */
+@layer theme{:root,:host{--ext-spacing:4px}}@layer base,components;@layer utilities{.ext\:p-4{padding:calc(var(--ext-spacing) * 4)}}

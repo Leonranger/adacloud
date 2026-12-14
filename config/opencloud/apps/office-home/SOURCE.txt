@@ -1,0 +1,6 @@
+Office Home 1.0.0
+Commit: 0c58f9e7bff3d321ca58c8f3e3b49ad0a407c540
+Source: https://github.com/phillip9933/opencloud-office-home/tree/0c58f9e7bff3d321ca58c8f3e3b49ad0a407c540
+Source archive: https://github.com/phillip9933/opencloud-office-home/archive/0c58f9e7bff3d321ca58c8f3e3b49ad0a407c540.tar.gz
+Build: pnpm install --frozen-lockfile --ignore-scripts && pnpm build
+Installation: https://github.com/phillip9933/opencloud-office-home/blob/0c58f9e7bff3d321ca58c8f3e3b49ad0a407c540/docs/installation.md

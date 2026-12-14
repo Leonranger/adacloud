@@ -1,0 +1,8 @@
+{
+  "config": {},
+  "name": "forms",
+  "version": "1.2.0",
+  "description": "OpenCloud Forms: forms as a native OpenCloud file type",
+  "license": "AGPL-3.0",
+  "entrypoint": "js/remoteEntry-C4MWPHMz.mjs"
+}

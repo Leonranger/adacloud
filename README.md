@@ -1,5 +1,8 @@
 # OpenCloud Compose
 
+> [!NOTE]
+> This fork is **AdaCloud** — a customized OpenCloud deployment (green branding, extra web extensions, Keycloak/LDAP identity, ClamAV, Radicale). If you want to run this exact stack yourself, start with **[RUNNING-ADACLOUD.md](RUNNING-ADACLOUD.md)** instead of the generic instructions below. The rest of this file is the original, unmodified upstream documentation.
+
 This repository provides Docker Compose configurations for deploying OpenCloud in various environments.
 
 > [!IMPORTANT]

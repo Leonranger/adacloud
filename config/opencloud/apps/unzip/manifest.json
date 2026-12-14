@@ -1,0 +1,7 @@
+{
+  "name": "web-app-unzip",
+  "version": "2.2.3",
+  "description": "OpenCloud Web unzip",
+  "license": "AGPL-3.0",
+  "entrypoint": "js/remoteEntry-DMKdR5j8.mjs"
+}
